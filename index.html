@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sanjha Chulha – Desi Family Restaurant</title>
+
+<style>
+:root{
+  --bg:#0f1a14;
+  --card:#16261e;
+  --accent:#d4a373;
+  --text:#f5f5f5;
+  --muted:#bdbdbd;
+  --border:#24382d;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+/* ---------- HEADER ---------- */
+header{
+  text-align:center;
+  padding:24px 16px;
+  border-bottom:1px solid var(--border);
+}
+
+header h1{
+  font-size:26px;
+  letter-spacing:1px;
+  color:var(--accent);
+}
+
+header p{
+  font-size:14px;
+  color:var(--muted);
+  margin-top:6px;
+}
+
+/* ---------- STICKY NAV ---------- */
+nav{
+  position:sticky;
+  top:0;
+  background:var(--bg);
+  border-bottom:1px solid var(--border);
+  display:flex;
+  overflow-x:auto;
+  z-index:100;
+}
+
+nav a{
+  padding:12px 16px;
+  font-size:14px;
+  text-decoration:none;
+  color:var(--muted);
+  white-space:nowrap;
+}
+
+nav a:hover{
+  color:var(--text);
+}
+
+/* ---------- SECTIONS ---------- */
+section{
+  padding:20px 16px;
+  border-bottom:1px solid var(--border);
+}
+
+section h2{
+  color:var(--accent);
+  font-size:20px;
+  margin-bottom:12px;
+}
+
+section img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+/* ---------- MENU LIST ---------- */
+.menu-list{
+  background:var(--card);
+  border-radius:14px;
+  padding:10px 14px;
+}
+
+.item{
+  display:flex;
+  justify-content:space-between;
+  padding:8px 0;
+  border-bottom:1px dashed var(--border);
+  font-size:15px;
+}
+
+.item:last-child{border-bottom:none}
+
+.price{
+  color:var(--text);
+  font-weight:500;
+  white-space:nowrap;
+}
+
+/* ---------- FOOTER ---------- */
+footer{
+  text-align:center;
+  padding:20px;
+  font-size:13px;
+  color:var(--muted);
+}
+
+.menu-subtitle{
+  margin-top:14px;
+  margin-bottom:6px;
+  font-size:14px;
+  color:var(--text-muted);
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+.package {
+  background: var(--card-dark);
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.package h3 {
+  font-size: 16px;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.package .price {
+  font-size: 14px;
+  color: var(--text-light);
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.package p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.menu-cover {
+  width: 100%;
+  background: #0b1512;   /* side color */
+}
+
+/* REAL FIX YAHAN HAI */
+.cover-img {
+  width: 100vw;          /* 🔥 full viewport width */
+  height: auto;          /* aspect ratio safe */
+  display: block;
+
+  margin: 0;             /* ❌ no centering gap */
+  border-radius: 0;      /* ❌ remove roundness for cover */
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>SANJHA CHULHA</h1>
+  <p>Desi Garden Family Restaurant · Veg & Non-Veg</p>
+</header>
+
+<!-- SANJHA CHULHA COVER -->
+<section class="menu-cover sc-cover">
+  <img src="images/sc-cover.jpg"
+       alt="Sanjha Chulha Menu Cover"
+       class="cover-img">
+</section>
+
+
+
+
+<section id="papad">
+  <h2>Papad · Soup · Salad · Raita</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-papad-soup-salad.jpg" alt="Papad Soup Salad Raita" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <!-- PAPAD -->
+    <div class="menu-subtitle">Papad</div>
+    <div class="item"><span>Roasted Papad</span><span class="price">₹25</span></div>
+    <div class="item"><span>Fry Papad</span><span class="price">₹30</span></div>
+    <div class="item"><span>Masala Papad</span><span class="price">₹50</span></div>
+    <div class="item"><span>Papad Bhurji</span><span class="price">₹150</span></div>
+    <div class="item"><span>Sindhi Papad</span><span class="price">₹80</span></div>
+
+    <!-- SALAD -->
+    <div class="menu-subtitle">Salad</div>
+    <div class="item"><span>Green Salad</span><span class="price">₹60</span></div>
+    <div class="item"><span>Dahi Kachumber</span><span class="price">₹80</span></div>
+
+    <!-- RAITA / CURD -->
+    <div class="menu-subtitle">Raita / Curd</div>
+    <div class="item"><span>Bundi Raita</span><span class="price">₹70</span></div>
+    <div class="item"><span>Veg Raita</span><span class="price">₹70</span></div>
+    <div class="item"><span>Plain Curd</span><span class="price">₹50</span></div>
+
+    <!-- SOUPS -->
+    <div class="menu-subtitle">Soups</div>
+    <div class="item"><span>Tomato Soup</span><span class="price">₹160</span></div>
+    <div class="item"><span>Veg Hot & Sour</span><span class="price">₹180</span></div>
+    <div class="item"><span>Veg Manchow</span><span class="price">₹180</span></div>
+    <div class="item"><span>Lemon Coriander</span><span class="price">₹160</span></div>
+    <div class="item"><span>Chicken Hot & Sour</span><span class="price">₹190</span></div>
+    <div class="item"><span>Chicken Manchow</span><span class="price">₹200</span></div>
+
+  </div>
+</section>
+
+<section id="chinese">
+  <h2>Chinese (Veg & Non-Veg)</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-chinese.jpg" alt="Chinese Veg and Non Veg" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <!-- VEG CHINESE -->
+    <div class="menu-subtitle">Veg Chinese</div>
+    <div class="item"><span>Veg Chowmin</span><span class="price">₹170</span></div>
+    <div class="item"><span>Veg Noodles</span><span class="price">₹190</span></div>
+    <div class="item"><span>Veg Manchurian</span><span class="price">₹190</span></div>
+    <div class="item"><span>Manchurian Noodles</span><span class="price">₹220</span></div>
+    <div class="item"><span>Paneer Manchurian Noodles</span><span class="price">₹240</span></div>
+    <div class="item"><span>Corn Chilli</span><span class="price">₹190</span></div>
+    <div class="item"><span>Paneer Chilli</span><span class="price">₹240</span></div>
+    <div class="item"><span>Mushroom Chilli</span><span class="price">₹240</span></div>
+    <div class="item"><span>Chana Chilli</span><span class="price">₹190</span></div>
+    <div class="item"><span>Veg Crispy</span><span class="price">₹190</span></div>
+    <div class="item"><span>Paneer Crispy</span><span class="price">₹220</span></div>
+    <div class="item"><span>Veg 65</span><span class="price">₹190</span></div>
+    <div class="item"><span>Paneer 65</span><span class="price">₹240</span></div>
+
+    <!-- NON VEG CHINESE -->
+    <div class="menu-subtitle">Non-Veg Chinese</div>
+    <div class="item"><span>Chicken Noodles</span><span class="price">₹230</span></div>
+    <div class="item"><span>Chicken Manchurian</span><span class="price">₹250</span></div>
+    <div class="item"><span>Chicken Manchurian Noodles</span><span class="price">₹260</span></div>
+    <div class="item"><span>Egg Noodles</span><span class="price">₹180</span></div>
+    <div class="item"><span>Egg Chilli</span><span class="price">₹190</span></div>
+    <div class="item"><span>Chicken Chilli</span><span class="price">₹270</span></div>
+    <div class="item"><span>Chicken 65</span><span class="price">₹270</span></div>
+    <div class="item"><span>Garlic Chicken</span><span class="price">₹270</span></div>
+    <div class="item"><span>Chicken Lollipop</span><span class="price">₹290</span></div>
+    <div class="item"><span>Crispy Chicken</span><span class="price">₹270</span></div>
+    <div class="item"><span>Black Pepper Chicken</span><span class="price">₹270</span></div>
+    <div class="item"><span>Jungli Chicken</span><span class="price">₹270</span></div>
+
+    <!-- FRIED RICE -->
+    <div class="menu-subtitle">Fried Rice (Veg)</div>
+    <div class="item"><span>Veg Fried Rice</span><span class="price">₹200</span></div>
+    <div class="item"><span>Manchurian Fried Rice</span><span class="price">₹220</span></div>
+    <div class="item"><span>Schezwan Fried Rice</span><span class="price">₹200</span></div>
+    <div class="item"><span>Combination Fried Rice</span><span class="price">₹280</span></div>
+    <div class="item"><span>Paneer Fried Rice</span><span class="price">₹290</span></div>
+
+    <!-- NON VEG FRIED RICE -->
+    <div class="menu-subtitle">Fried Rice (Non-Veg)</div>
+    <div class="item"><span>Chicken Fried Rice</span><span class="price">₹240</span></div>
+    <div class="item"><span>Chicken Schezwan Fried Rice</span><span class="price">₹250</span></div>
+    <div class="item"><span>Egg Fried Rice</span><span class="price">₹190</span></div>
+    <div class="item"><span>Egg Schezwan Fried Rice</span><span class="price">₹190</span></div>
+    <div class="item"><span>Chicken Manchurian Rice</span><span class="price">₹240</span></div>
+    <div class="item"><span>Chicken Combination Fried Rice</span><span class="price">₹300</span></div>
+
+  </div>
+</section>
+
+<section id="starters-tandoori">
+  <h2>Starters & Tandoori</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-starters-tandoori.jpg" alt="Starters and Tandoori" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <!-- VEG STARTERS -->
+    <div class="menu-subtitle">Veg Starters</div>
+    <div class="item"><span>Paneer Pakoda</span><span class="price">₹190</span></div>
+    <div class="item"><span>Onion Pakoda</span><span class="price">₹160</span></div>
+    <div class="item"><span>Hara Bhara Kabab</span><span class="price">₹180</span></div>
+    <div class="item"><span>Paneer Cheese Ball</span><span class="price">₹190</span></div>
+    <div class="item"><span>Jungli Paneer</span><span class="price">₹220</span></div>
+    <div class="item"><span>Chola Crunchy</span><span class="price">₹190</span></div>
+    <div class="item"><span>American Chola</span><span class="price">₹190</span></div>
+    <div class="item"><span>Dal Snacks</span><span class="price">₹190</span></div>
+    <div class="item"><span>Peanut Masala</span><span class="price">₹180</span></div>
+    <div class="item"><span>Garlic Green Peas Fry</span><span class="price">₹180</span></div>
+    <div class="item"><span>Garlic Fry</span><span class="price">₹180</span></div>
+    <div class="item"><span>Finger Chips</span><span class="price">₹190</span></div>
+    <div class="item"><span>Paneer Fry</span><span class="price">₹190</span></div>
+
+    <!-- NON VEG STARTERS -->
+    <div class="menu-subtitle">Non-Veg Starters</div>
+    <div class="item"><span>Boil Egg</span><span class="price">₹50</span></div>
+    <div class="item"><span>Fry Egg</span><span class="price">₹60</span></div>
+    <div class="item"><span>Egg Omlet</span><span class="price">₹100</span></div>
+    <div class="item"><span>Egg Cheese Omlet</span><span class="price">₹120</span></div>
+    <div class="item"><span>Chicken Oil Roast</span><span class="price">₹220</span></div>
+    <div class="item"><span>Tangadi Fry</span><span class="price">₹240</span></div>
+    <div class="item"><span>Desi Chicken Lapeta</span><span class="price">₹320</span></div>
+    <div class="item"><span>Desi Chicken Tawa Bhuna</span><span class="price">₹340</span></div>
+    <div class="item"><span>Chicken Boti Fry</span><span class="price">₹270</span></div>
+    <div class="item"><span>Mutton Lapeta</span><span class="price">₹320</span></div>
+    <div class="item"><span>Mutton Tawa Bhuna</span><span class="price">₹320</span></div>
+    <div class="item"><span>Fish Oil Fry</span><span class="price">₹280</span></div>
+    <div class="item"><span>Fish Bhuna</span><span class="price">₹290</span></div>
+    <div class="item"><span>Fish Lapeta</span><span class="price">₹290</span></div>
+
+    <!-- TANDOORI VEG -->
+    <div class="menu-subtitle">Tandoori Veg</div>
+    <div class="item"><span>Paneer Tikka</span><span class="price">₹250</span></div>
+    <div class="item"><span>Paneer Malai Tikka</span><span class="price">₹270</span></div>
+    <div class="item"><span>Veg Sikh Kabab</span><span class="price">₹200</span></div>
+    <div class="item"><span>Paneer Haryali Tikka</span><span class="price">₹270</span></div>
+    <div class="item"><span>Paneer Garlic Tikka</span><span class="price">₹290</span></div>
+
+    <!-- TANDOORI NON VEG -->
+    <div class="menu-subtitle">Tandoori Non-Veg</div>
+    <div class="item"><span>Chicken Tandoori (Half)</span><span class="price">₹260</span></div>
+    <div class="item"><span>Chicken Tandoori (Full)</span><span class="price">₹480</span></div>
+    <div class="item"><span>Chicken Tikka</span><span class="price">₹280</span></div>
+    <div class="item"><span>Chicken Malai Tikka</span><span class="price">₹320</span></div>
+    <div class="item"><span>Chicken Haryali Tikka</span><span class="price">₹280</span></div>
+    <div class="item"><span>Chicken Garlic Tikka</span><span class="price">₹290</span></div>
+    <div class="item"><span>Chicken Sikh Kabab</span><span class="price">₹290</span></div>
+    <div class="item"><span>Chicken Achari Tikka</span><span class="price">₹290</span></div>
+    <div class="item"><span>Chicken Nawabi Tikka</span><span class="price">₹350</span></div>
+
+    <!-- OTHERS -->
+    <div class="menu-subtitle">Others</div>
+    <div class="item"><span>Mutton Shami Kabab</span><span class="price">₹460</span></div>
+    <div class="item"><span>Mutton Tikka</span><span class="price">₹460</span></div>
+    <div class="item"><span>Fish Tikka</span><span class="price">₹380</span></div>
+    <div class="item"><span>Fish Garlic Tikka</span><span class="price">₹390</span></div>
+
+  </div>
+</section>
+
+<section id="main-course-veg-paneer">
+  <h2>Main Course (Veg & Paneer)</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-veg-main-course.jpg" alt="Veg and Paneer Main Course" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <!-- VEG MAIN COURSE -->
+    <div class="menu-subtitle">Veg Main Course</div>
+    <div class="item"><span>Mix Veg</span><span class="price">₹230</span></div>
+    <div class="item"><span>Veg Maratha</span><span class="price">₹230</span></div>
+    <div class="item"><span>Veg Kolhapuri</span><span class="price">₹240</span></div>
+    <div class="item"><span>Veg Maharaja</span><span class="price">₹240</span></div>
+    <div class="item"><span>Veg Kofta</span><span class="price">₹240</span></div>
+    <div class="item"><span>Veg Malai Kofta</span><span class="price">₹270</span></div>
+    <div class="item"><span>Methi Mutter Malai</span><span class="price">₹270</span></div>
+    <div class="item"><span>Mutter Masala</span><span class="price">₹210</span></div>
+    <div class="item"><span>Baigan Bharta</span><span class="price">₹190</span></div>
+    <div class="item"><span>Tomato Chatni</span><span class="price">₹170</span></div>
+    <div class="item"><span>Sev Bhaji</span><span class="price">₹190</span></div>
+    <div class="item"><span>Veg Kadai</span><span class="price">₹190</span></div>
+
+    <!-- PANEER MAIN COURSE -->
+    <div class="menu-subtitle">Paneer Main Course</div>
+    <div class="item"><span>Paneer Masala</span><span class="price">₹230</span></div>
+    <div class="item"><span>Paneer Kadai</span><span class="price">₹240</span></div>
+    <div class="item"><span>Paneer Lachedar</span><span class="price">₹240</span></div>
+    <div class="item"><span>Paneer Kolhapuri</span><span class="price">₹240</span></div>
+    <div class="item"><span>Paneer Bhurji</span><span class="price">₹290</span></div>
+    <div class="item"><span>Paneer Patiyala</span><span class="price">₹260</span></div>
+    <div class="item"><span>Paneer Mutter</span><span class="price">₹240</span></div>
+    <div class="item"><span>Paneer Butter Masala</span><span class="price">₹290</span></div>
+    <div class="item"><span>Paneer Tikka Masala</span><span class="price">₹320</span></div>
+    <div class="item"><span>Paneer Kaju Masala</span><span class="price">₹340</span></div>
+    <div class="item"><span>Mushroom Masala</span><span class="price">₹240</span></div>
+    <div class="item"><span>Paneer Mushroom Masala</span><span class="price">₹290</span></div>
+
+  </div>
+</section>
+
+<section id="chicken-main-course">
+  <h2>Chicken Main Course</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-chicken-main-course.jpg" alt="Chicken Main Course" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <!-- BOILER CHICKEN -->
+    <div class="menu-subtitle">Chicken (Boiler) – Plate / Half / Full</div>
+
+    <div class="item">
+      <span>Chicken Curry</span>
+      <span class="price">₹240 / ₹460 / ₹850</span>
+    </div>
+    <div class="item">
+      <span>Chicken Masala</span>
+      <span class="price">₹260 / ₹500 / ₹950</span>
+    </div>
+    <div class="item">
+      <span>Chicken Kadai</span>
+      <span class="price">₹260 / ₹500 / ₹950</span>
+    </div>
+    <div class="item">
+      <span>Chicken Butter</span>
+      <span class="price">₹290 / ₹550 / ₹1050</span>
+    </div>
+    <div class="item">
+      <span>Chicken Kolhapuri</span>
+      <span class="price">₹260 / ₹500 / ₹950</span>
+    </div>
+    <div class="item">
+      <span>Chicken Handi</span>
+      <span class="price">₹260 / ₹500 / ₹950</span>
+    </div>
+    <div class="item">
+      <span>Chicken Saoji</span>
+      <span class="price">₹260 / ₹500 / ₹950</span>
+    </div>
+    <div class="item">
+      <span>Chicken Dhaba</span>
+      <span class="price">₹260 / ₹500 / ₹950</span>
+    </div>
+    <div class="item">
+      <span>Chicken Maharaja</span>
+      <span class="price">₹290 / ₹550 / ₹1050</span>
+    </div>
+
+    <!-- DESI CHICKEN -->
+    <div class="menu-subtitle">Chicken (Desi) – Plate / Half / Full</div>
+
+    <div class="item">
+      <span>Chicken Chulha Curry</span>
+      <span class="price">₹320 / ₹600 / ₹1150</span>
+    </div>
+    <div class="item">
+      <span>Chicken Dhaba</span>
+      <span class="price">₹330 / ₹620 / ₹1180</span>
+    </div>
+    <div class="item">
+      <span>Chicken Saoji</span>
+      <span class="price">₹330 / ₹620 / ₹1180</span>
+    </div>
+    <div class="item">
+      <span>Chicken Masala</span>
+      <span class="price">₹330 / ₹620 / ₹1180</span>
+    </div>
+    <div class="item">
+      <span>Chicken Kolhapuri</span>
+      <span class="price">₹330 / ₹620 / ₹1180</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="mutton-main-course">
+  <h2>Mutton Special</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-mutton-main-course.jpg" alt="Mutton Main Course" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <div class="menu-subtitle">Plate / Half / Full</div>
+
+    <div class="item">
+      <span>Mutton Chulha Curry</span>
+      <span class="price">₹280 / ₹550 / ₹1050</span>
+    </div>
+
+    <div class="item">
+      <span>Mutton Masala</span>
+      <span class="price">₹290 / ₹580 / ₹1080</span>
+    </div>
+
+    <div class="item">
+      <span>Mutton Saoji</span>
+      <span class="price">₹290 / ₹580 / ₹1080</span>
+    </div>
+
+    <div class="item">
+      <span>Mutton Malwani</span>
+      <span class="price">₹320 / ₹600 / ₹1150</span>
+    </div>
+
+    <div class="item">
+      <span>Mutton Kolhapuri</span>
+      <span class="price">₹290 / ₹580 / ₹1080</span>
+    </div>
+
+    <div class="item">
+      <span>Mutton Rara</span>
+      <span class="price">₹320 / ₹600 / ₹1150</span>
+    </div>
+
+    <div class="item">
+      <span>Mutton Dhaba</span>
+      <span class="price">₹290 / ₹580 / ₹1080</span>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="egg-fish">
+  <h2>Egg & Fish</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-egg-fish.jpg" alt="Egg and Fish Curry" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <!-- EGG ITEMS -->
+    <div class="menu-subtitle">Egg</div>
+
+    <div class="item">
+      <span>Egg Chulha Curry</span>
+      <span class="price">₹160</span>
+    </div>
+
+    <div class="item">
+      <span>Egg Masala</span>
+      <span class="price">₹180</span>
+    </div>
+
+    <div class="item">
+      <span>Egg Bhurji</span>
+      <span class="price">₹130</span>
+    </div>
+
+    <!-- FISH ITEMS -->
+    <div class="menu-subtitle">Fish</div>
+
+    <div class="item">
+      <span>Fish Chulha Curry</span>
+      <span class="price">₹280</span>
+    </div>
+
+    <div class="item">
+      <span>Fish Masala</span>
+      <span class="price">₹290</span>
+    </div>
+
+    <div class="item">
+      <span>Fish Tikka Masala</span>
+      <span class="price">₹350</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="dal">
+  <h2>Dal</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-dal.jpg" alt="Indian Dal" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <div class="item">
+      <span>Dal Jeera</span>
+      <span class="price">₹130</span>
+    </div>
+
+    <div class="item">
+      <span>Plain Dal</span>
+      <span class="price">₹110</span>
+    </div>
+
+    <div class="item">
+      <span>Dal Tadka</span>
+      <span class="price">₹180</span>
+    </div>
+
+    <div class="item">
+      <span>Dal Fry</span>
+      <span class="price">₹150</span>
+    </div>
+
+    <div class="item">
+      <span>Lasuni Dal</span>
+      <span class="price">₹180</span>
+    </div>
+
+    <div class="item">
+      <span>Dal Kolhapuri</span>
+      <span class="price">₹180</span>
+    </div>
+
+    <div class="item">
+      <span>Dal Khichadi</span>
+      <span class="price">₹200</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="rice-biryani">
+  <h2>Rice & Biryani</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-rice-biryani.jpg" alt="Rice and Biryani" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <!-- RICE -->
+    <div class="menu-subtitle">Rice</div>
+
+    <div class="item">
+      <span>Plain Rice</span>
+      <span class="price">₹80 / ₹150</span>
+    </div>
+
+    <div class="item">
+      <span>Jeera Rice</span>
+      <span class="price">₹90 / ₹170</span>
+    </div>
+
+    <div class="item">
+      <span>Jeera Garlic Rice</span>
+      <span class="price">₹180</span>
+    </div>
+
+    <div class="item">
+      <span>Mutter Rice</span>
+      <span class="price">₹160</span>
+    </div>
+
+    <!-- PULAO & BIRYANI -->
+    <div class="menu-subtitle">Pulao & Biryani</div>
+
+    <div class="item">
+      <span>Veg Pulao</span>
+      <span class="price">₹200</span>
+    </div>
+
+    <div class="item">
+      <span>Paneer Pulao</span>
+      <span class="price">₹200</span>
+    </div>
+
+    <div class="item">
+      <span>Paneer Biryani</span>
+      <span class="price">₹220</span>
+    </div>
+
+    <div class="item">
+      <span>Mushroom Biryani</span>
+      <span class="price">₹220</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="roti-naan">
+  <h2>Roti & Naan</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-roti-naan.jpg" alt="Roti and Naan" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <div class="item">
+      <span>Tawa Roti</span>
+      <span class="price">₹15</span>
+    </div>
+
+    <div class="item">
+      <span>Tandoori Roti</span>
+      <span class="price">₹20</span>
+    </div>
+
+    <div class="item">
+      <span>Tandoori Roti Butter</span>
+      <span class="price">₹25</span>
+    </div>
+
+    <div class="item">
+      <span>Lacha Paratha</span>
+      <span class="price">₹50</span>
+    </div>
+
+    <div class="item">
+      <span>Garlic Naan</span>
+      <span class="price">₹70</span>
+    </div>
+
+    <div class="item">
+      <span>Butter Naan</span>
+      <span class="price">₹60</span>
+    </div>
+
+    <div class="item">
+      <span>Plain Naan</span>
+      <span class="price">₹50</span>
+    </div>
+
+    <div class="item">
+      <span>Stuff Kulcha</span>
+      <span class="price">₹80</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="drinks">
+  <h2>Drinks</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-drinks.jpg" alt="Drinks" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <div class="item">
+      <span>Soft Drinks</span>
+      <span class="price">₹60</span>
+    </div>
+
+    <div class="item">
+      <span>Fresh Lime Soda</span>
+      <span class="price">₹50</span>
+    </div>
+
+    <div class="item">
+      <span>Butter Milk</span>
+      <span class="price">₹50</span>
+    </div>
+
+    <div class="item">
+      <span>Mojito</span>
+      <span class="price">₹120</span>
+    </div>
+
+    <div class="item">
+      <span>Blue Lagon</span>
+      <span class="price">₹120</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="dessert">
+  <h2>Dessert</h2>
+
+  <!-- OPTIONAL IMAGE -->
+  <img src="images/sc-dessert.jpg" alt="Dessert" style="margin-bottom:12px;">
+
+  <div class="menu-list">
+
+    <div class="item">
+      <span>Gulab Jamun</span>
+      <span class="price">₹60</span>
+    </div>
+
+    <div class="item">
+      <span>Ras Gulla</span>
+      <span class="price">₹60</span>
+    </div>
+
+  </div>
+</section>
+
+<section id="party-packages">
+  <h2>Party Packages</h2>
+
+  <div class="menu-list">
+
+    <div class="package">
+      <h3>Special Pure Veg Pack</h3>
+      <p class="price">₹350 per person</p>
+      <p>
+        1 Veg Starter, 1 Veg Sabji, 1 Paneer Sabji, Dal Fry, Plain Rice,
+        Chapati / Tandoori Roti, 1 Sweet, Plain Raita, Salad, Papad
+      </p>
+    </div>
+
+    <div class="package">
+      <h3>Premium Pure Veg Pack</h3>
+      <p class="price">₹550 per person</p>
+      <p>
+        1 Veg Soup, 2 Veg Starter, 1 Veg Sabji, 1 Paneer Sabji,
+        Dal Fry / Tadka / Dhaba, Tandoori, Butter Naan,
+        Jeera Rice / Pulao, Mix Pakoda,
+        Bundi Raita / Veg Raita / Kadi,
+        1 Sweet, Salad, Papad, Pani Puri Stall
+      </p>
+    </div>
+
+    <div class="package">
+      <h3>Mix Veg & Non-Veg Pack</h3>
+      <p class="price">₹400 per person</p>
+      <p>
+        1 Veg Starter, 1 Non-Veg Starter,
+        1 Chicken Sabji (Broiler),
+        1 Veg Sabji, Dal Fry,
+        Chapati / Tandoori Roti,
+        Plain Rice, 1 Sweet,
+        Plain Raita, Salad, Papad
+      </p>
+    </div>
+
+    <div class="package">
+      <h3>Mix Premium Pack</h3>
+      <p class="price">₹700 per person</p>
+      <p>
+        2 Soup (Veg & Chicken),
+        2 Starter (Veg & Chicken),
+        1 Chicken Sabji (Broiler),
+        2 Veg Sabji, Dal Fry,
+        Tandoori, Butter Naan,
+        Jeera Rice / Pulao / Biryani Rice,
+        Mix Pakoda,
+        Bundi Raita / Veg Raita,
+        1 Sweet, Salad, Papad
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<footer>
+  © Sanjha Chulha · Desi Garden Family Restaurant
+</footer>
+
+</body>
+</html>
